@@ -1,0 +1,16 @@
+cache/
+__pycache__/
+*.pyc
+data/
+results/
+REPORT.md
+
+# environments, editors and OS files
+.venv/
+venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+*.log
